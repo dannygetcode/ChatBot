@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1500" height="720" viewBox="0 0 1500 720">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#1B1F24" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#1B1F24"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1B1F24"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="60" cy="162" r="12" fill="#fff" stroke="#1B1F24" stroke-width="1.5"/>
+<polyline points="60,174 60,208" fill="none" stroke="#1B1F24" stroke-width="1.50"/>
+<polyline points="38,186 82,186" fill="none" stroke="#1B1F24" stroke-width="1.50"/>
+<polyline points="40,236 60,208 80,236" fill="none" stroke="#1B1F24" stroke-width="1.50"/>
+<text x="60.0" y="256.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1B1F24">Ciudadano</text>
+<rect x="130" y="60" width="320" height="420" rx="8" fill="none" stroke="#1B1F24" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="142.0" y="82.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1B1F24">Frontend (Next.js 16)</text>
+<rect x="150" y="170" width="280" height="90" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<rect x="404" y="178" width="16" height="20" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="400" y="182" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="400" y="190" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="290.0" y="190.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="290.0" y="209.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Chat.tsx</text>
+<text x="290.0" y="228.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">React 19, streaming,</text>
+<text x="290.0" y="247.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">fuentes y sugerencias</text>
+<rect x="150" y="330" width="280" height="90" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<rect x="404" y="338" width="16" height="20" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="400" y="342" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="400" y="350" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="290.0" y="360.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="290.0" y="379.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Route handlers (BFF)</text>
+<text x="290.0" y="398.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">/api/chat, /api/salud</text>
+<rect x="500" y="60" width="600" height="620" rx="8" fill="none" stroke="#1B1F24" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="512.0" y="82.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1B1F24">Backend (FastAPI)</text>
+<rect x="530" y="110" width="250" height="90" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<rect x="754" y="118" width="16" height="20" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="750" y="122" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="750" y="130" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="655.0" y="130.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="655.0" y="149.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">API REST</text>
+<text x="655.0" y="168.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">/api/chat (SSE), /api/salud</text>
+<text x="655.0" y="187.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">/api/documentos (token)</text>
+<rect x="530" y="270" width="250" height="100" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<rect x="754" y="278" width="16" height="20" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="750" y="282" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="750" y="290" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="655.0" y="295.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="655.0" y="314.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">ChatService</text>
+<text x="655.0" y="333.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">recupera y filtra fuentes,</text>
+<text x="655.0" y="352.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">arma el prompt, transmite</text>
+<rect x="530" y="560" width="250" height="90" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<rect x="754" y="568" width="16" height="20" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="750" y="572" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="750" y="580" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="655.0" y="580.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="655.0" y="599.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Ingesta</text>
+<text x="655.0" y="618.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">fragmenta y guarda</text>
+<text x="655.0" y="637.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">PDF, Markdown y texto</text>
+<rect x="830" y="110" width="240" height="90" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<text x="950.0" y="130.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«interface»</text>
+<text x="950.0" y="149.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">LLMProvider</text>
+<text x="950.0" y="168.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">interfaz común</text>
+<text x="950.0" y="187.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">(ADR 0002)</text>
+<rect x="830" y="280" width="240" height="90" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<rect x="1044" y="288" width="16" height="20" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1040" y="292" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1040" y="300" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="950.0" y="300.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="950.0" y="319.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Embedder</text>
+<text x="950.0" y="338.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">FastEmbed multilingüe</text>
+<text x="950.0" y="357.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">384 dimensiones, local</text>
+<rect x="830" y="450" width="240" height="90" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<rect x="1044" y="458" width="16" height="20" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1040" y="462" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1040" y="470" width="8" height="4" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="950.0" y="470.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="950.0" y="489.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">VectorStore</text>
+<text x="950.0" y="508.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">memoria (desarrollo)</text>
+<text x="950.0" y="527.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">o pgvector (producción)</text>
+<rect x="1150" y="60" width="320" height="380" rx="8" fill="none" stroke="#1B1F24" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1162.0" y="82.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1B1F24">Proveedores (LLM_PROVIDER)</text>
+<rect x="1170" y="110" width="280" height="80" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<text x="1310.0" y="135.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«servicio»</text>
+<text x="1310.0" y="154.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Gratis</text>
+<text x="1310.0" y="173.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">ollama (local), groq, gemini</text>
+<rect x="1170" y="220" width="280" height="80" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<text x="1310.0" y="245.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«servicio»</text>
+<text x="1310.0" y="264.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">De pago</text>
+<text x="1310.0" y="283.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">openai, anthropic (Claude)</text>
+<rect x="1170" y="330" width="280" height="80" rx="8" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<text x="1310.0" y="355.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«modo»</text>
+<text x="1310.0" y="374.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Sin modelo</text>
+<text x="1310.0" y="393.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">extractivo: cita el fragmento</text>
+<path d="M1180,492 V618 A130.0,12 0 0 0 1440,618 V492" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<ellipse cx="1310.0" cy="492" rx="130.0" ry="12" fill="#F5F8FC" stroke="#1B1F24" stroke-width="1.6"/>
+<text x="1310.0" y="538.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1B1F24">«database»</text>
+<text x="1310.0" y="557.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">PostgreSQL</text>
+<text x="1310.0" y="576.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">+ pgvector</text>
+<text x="1310.0" y="595.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1B1F24">tabla fragmentos</text>
+<polyline points="90,215 150,215" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="290,260 290,330" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<text x="300.0" y="296.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">fetch /api/chat</text>
+<polyline points="430,375 470,375 470,155 530,155" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<rect x="462.2" y="254.5" width="25.5" height="16.5" fill="#fff"/>
+<text x="475.0" y="265.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">SSE</text>
+<polyline points="655,200 655,270" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="780,300 805,300 805,155 830,155" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="780,325 830,325" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="780,350 805,350 805,495 830,495" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="1070,155 1150,155" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<rect x="1090.8" y="132.5" width="38.5" height="16.5" fill="#fff"/>
+<text x="1110.0" y="143.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">HTTPS</text>
+<polyline points="1070,495 1125,495 1125,555 1180,555" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<rect x="1112.2" y="514.5" width="25.5" height="16.5" fill="#fff"/>
+<text x="1125.0" y="525.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">SQL</text>
+<polyline points="530,185 515,185 515,605 530,605" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="780,605 950,605 950,540" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#open)"/>
+<rect x="842.5" y="582.5" width="45.0" height="16.5" fill="#fff"/>
+<text x="865.0" y="593.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">guarda</text>
+<text x="750.0" y="706.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#4A5563">Arquitectura de MikhailAI. El navegador solo habla con Next.js; el backend elige el proveedor con LLM_PROVIDER.</text>
+</svg>

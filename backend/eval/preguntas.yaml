@@ -1,0 +1,50 @@
+# Conjunto de evaluación de la recuperación (RNF-05).
+# Cada pregunta indica el documento que debería aparecer entre las fuentes.
+# Se mide con el modelo de embeddings real: `uv run python -m eval.evaluar`.
+
+- pregunta: ¿Qué necesito para sacar el certificado de residencia?
+  documento: tramites-frecuentes.md
+- pregunta: Voy a vender mi casa, ¿cómo saco el paz y salvo del predial?
+  documento: tramites-frecuentes.md
+- pregunta: ¿Necesito permiso para construir un segundo piso?
+  documento: tramites-frecuentes.md
+- pregunta: Quiero abrir una tienda, ¿qué registros debo hacer?
+  documento: tramites-frecuentes.md
+- pregunta: ¿Hasta cuándo tengo descuento si pago el predial?
+  documento: impuesto-predial.md
+- pregunta: Debo impuestos de años pasados, ¿puedo pagar por cuotas?
+  documento: impuesto-predial.md
+- pregunta: ¿Dónde puedo pagar el impuesto de mi apartamento?
+  documento: impuesto-predial.md
+- pregunta: Mi placa termina en 7, ¿qué día no puedo salir?
+  documento: movilidad-pico-y-placa.md
+- pregunta: ¿Los carros eléctricos tienen pico y placa?
+  documento: movilidad-pico-y-placa.md
+- pregunta: ¿A qué hora empiezan a pasar los buses?
+  documento: movilidad-pico-y-placa.md
+- pregunta: ¿Cómo pongo una queja contra la alcaldía?
+  documento: pqrs-atencion-ciudadana.md
+- pregunta: ¿Cuántos días tienen para responderme una petición?
+  documento: pqrs-atencion-ciudadana.md
+- pregunta: ¿En qué horario atienden presencialmente?
+  documento: pqrs-atencion-ciudadana.md
+- pregunta: ¿Qué sitios turísticos puedo visitar en Tunja?
+  documento: turismo-y-cultura.md
+- pregunta: ¿Cuándo es el Aguinaldo Boyacense?
+  documento: turismo-y-cultura.md
+- pregunta: ¿Qué ropa llevo si voy de visita? ¿Hace frío?
+  documento: turismo-y-cultura.md
+
+# Preguntas fuera de tema: no deberían recuperar ninguna fuente (documento: null).
+- pregunta: ¿Quién ganó el último mundial de fútbol?
+  documento: null
+- pregunta: Dame una receta de arepas
+  documento: null
+- pregunta: ¿Cuál es la capital de Francia?
+  documento: null
+- pregunta: Escríbeme un poema de amor
+  documento: null
+- pregunta: ¿Cómo instalo Python en Windows?
+  documento: null
+- pregunta: ¿Qué opinas del presidente?
+  documento: null

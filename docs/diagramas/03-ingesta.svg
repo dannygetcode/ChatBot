@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1360" height="690" viewBox="0 0 1360 690">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#1B1F24" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#1B1F24"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1B1F24"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="50" width="380" height="250" rx="8" fill="#fff" stroke="#6B7280" stroke-width="1.2"/>
+<rect x="40" y="50" width="380" height="30" rx="8" fill="#F2F2F2" stroke="#6B7280" stroke-width="1.2"/>
+<text x="50" y="70" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.0" fill="#1B1F24"><tspan font-weight="bold">1. Documento</tspan><tspan font-style="italic"> (data/conocimiento o POST)</tspan></text>
+<rect x="55" y="95" width="350" height="99" rx="4" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="63.0" y="114.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">movilidad-pico-y-placa.md</text>
+<text x="63.0" y="131.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24"></text>
+<text x="63.0" y="148.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">## Pico y placa ...</text>
+<text x="63.0" y="165.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">| Día | Placas |</text>
+<text x="63.0" y="182.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">| Lunes | 1 y 2 |</text>
+<text x="55.0" y="245.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">PDF, Markdown o texto plano.</text>
+<rect x="490" y="50" width="380" height="250" rx="8" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="490" y="50" width="380" height="30" rx="8" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="500" y="70" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.0" fill="#1B1F24"><tspan font-weight="bold">2. extraer_texto()</tspan></text>
+<text x="505.0" y="105.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">PDF: pypdf página por página.</text>
+<text x="505.0" y="123.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">Markdown y texto: UTF-8 tal cual.</text>
+<text x="505.0" y="141.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24"></text>
+<text x="505.0" y="159.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">El texto no se recorta ni se</text>
+<text x="505.0" y="177.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">le quitan tildes (sin stemming).</text>
+<rect x="940" y="50" width="380" height="250" rx="8" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="940" y="50" width="380" height="30" rx="8" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="950" y="70" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.0" fill="#1B1F24"><tspan font-weight="bold">3. fragmentar()</tspan></text>
+<text x="955.0" y="105.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">Corta por secciones (##) y</text>
+<text x="955.0" y="123.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">agrupa líneas completas:</text>
+<text x="955.0" y="141.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">hasta 180 palabras con</text>
+<text x="955.0" y="159.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">30 de solape. Así las tablas</text>
+<text x="955.0" y="177.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">y listas llegan intactas.</text>
+<rect x="940" y="400" width="380" height="250" rx="8" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="940" y="400" width="380" height="30" rx="8" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="950" y="420" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.0" fill="#1B1F24"><tspan font-weight="bold">4. embed()</tspan><tspan font-style="italic"> (FastEmbed)</tspan></text>
+<rect x="955" y="445" width="350" height="65" rx="4" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="963.0" y="464.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">"Pico y placa. | Día | ..."</text>
+<text x="963.0" y="481.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">-&gt; [0.021, -0.113, 0.064, ...]</text>
+<text x="963.0" y="498.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">   384 dimensiones</text>
+<text x="955.0" y="560.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">Modelo multilingüe, en CPU,</text>
+<text x="955.0" y="578.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">gratis y sin clave.</text>
+<rect x="490" y="400" width="380" height="250" rx="8" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="490" y="400" width="380" height="30" rx="8" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="500" y="420" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.0" fill="#1B1F24"><tspan font-weight="bold">5. reemplazar_documento()</tspan><tspan font-style="italic"> (pgvector)</tspan></text>
+<rect x="505" y="445" width="350" height="99" rx="4" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="513.0" y="464.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">DELETE FROM fragmentos</text>
+<text x="513.0" y="481.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">  WHERE documento = %s;</text>
+<text x="513.0" y="498.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">INSERT INTO fragmentos</text>
+<text x="513.0" y="515.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">  (documento, seccion, texto,</text>
+<text x="513.0" y="532.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">   embedding) VALUES ...</text>
+<text x="505.0" y="590.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">Recargar un documento reemplaza</text>
+<text x="505.0" y="608.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1B1F24">su versión anterior.</text>
+<polyline points="420,175 490,175" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#filled)"/>
+<polyline points="870,175 940,175" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#filled)"/>
+<polyline points="1130,300 1130,400" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#filled)"/>
+<polyline points="940,525 870,525" fill="none" stroke="#1B1F24" stroke-width="1.50" marker-end="url(#filled)"/>
+<text x="680.0" y="676.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#4A5563">Ingesta de documentos. El borde gris es la entrada; los bordes azules son pasos del backend.</text>
+</svg>
